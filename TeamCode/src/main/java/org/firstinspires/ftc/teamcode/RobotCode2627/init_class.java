@@ -56,14 +56,14 @@ public class init_class {
     // Flywheels: REV HD Hex no gearbox, directly attached to 90 mm wheels.
     // Set these motor types correctly in the FTC Robot Configuration.
     // FTC setVelocity(rpm*6, AngleUnit.DEGREES) uses configured encoder spec.
-    private static final double FLYWHEEL_TEST_RPM = 900.0;
-    private static final double MAX_SHOOTER_RPM = 3800.0;
-    private static final double RPM_TOLERANCE = 150.0;
+    private static final double FLYWHEEL_TEST_RPM = 2700.0;
+    private static final double MAX_SHOOTER_RPM = 6000.0;
+    private static final double RPM_TOLERANCE = 450.0;
     // Set TRUE only after replacing the sample distance/RPM pairs with tests.
     public static final boolean DISTANCE_RPM_CALIBRATED = false;
     // PLACEHOLDERS ONLY; not correct/proven speeds for a 15-degree launcher.
-    private static final double[] SHOOT_DIST_M = {1.0, 2.0, 3.0, 4.0};
-    private static final double[] SHOOT_RPM = {1400, 2000, 2700, 3400};
+    private static final double[] SHOOT_DIST_M = {1.0, 2.0, 3.0, 4.0, 5.0, 6.0};
+    private static final double[] SHOOT_RPM = {1000, 2000, 3000, 4000, 5000, 6000};
     private static final double MIN_VALID_DIST_M = 0.3;
     private static final double MAX_VALID_DIST_M = 8.0;
     // ===========================================================
